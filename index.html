@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Rafa</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, Helvetica, sans-serif;
+color:white;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:linear-gradient(-45deg,#4f46e5,#7c3aed,#9333ea,#4f46e5);
+background-size:400% 400%;
+animation:bgMove 12s ease infinite;
+overflow-x:hidden;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.container{
+background:rgba(0,0,0,0.65);
+backdrop-filter:blur(8px);
+padding:30px 20px;
+border-radius:16px;
+max-width:500px;
+width:100%;
+text-align:center;
+box-shadow:0 10px 35px rgba(0,0,0,0.6);
+}
+
+h1{
+font-size:32px;
+margin-bottom:15px;
+text-shadow:0 0 10px rgba(255,255,255,0.6);
+}
+
+p{
+font-size:16px;
+line-height:1.6;
+margin-bottom:12px;
+}
+
+.spotify{
+margin-top:20px;
+}
+
+iframe{
+width:100%;
+border-radius:12px;
+}
+
+.footer{
+margin-top:18px;
+font-size:14px;
+opacity:0.7;
+}
+
+/* floating confetti */
+
+.confetti{
+position:fixed;
+top:-10px;
+width:8px;
+height:8px;
+background:white;
+opacity:0.8;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎉Happy Birthday Rafa</h1>
+
+<p>Hello Rafa,</p>
+
+<p>
+I just wanted to wish you a happy birthday. I'm sorry I couldn't get you a physical gift, but I still wanted to give you something.
+</p>
+
+<p>
+I hope you had a great birthday and that the day treated you well. You deserve it. I hope you have many more birthday filled with good memories, good music, and good people around you. and I know we havent always gotten on the right foot but I think you might enjoy this.
+</p>
+
+<p>
+So here's a playlist for you. Enjoy it and have an awesome birthday.
+</p>
+
+<div class="spotify">
+
+<iframe
+src="https://open.spotify.com/embed/playlist/6gEtFriGJEEUR9Fo9EFD0d?utm_source=generator"
+height="352"
+frameBorder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+</div>
+
+<div class="footer">
+Anthrax aint shi
+</div>
+
+</div>
+
+<script>
+
+/* generate confetti */
+
+for(let i=0;i<40;i++){
+let c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"vw";
+c.style.animationDuration=(3+Math.random()*5)+"s";
+c.style.background=`hsl(${Math.random()*360},80%,60%)`;
+document.body.appendChild(c);
+}
+
+</script>
+
+</body>
+</html>
